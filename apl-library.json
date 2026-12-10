@@ -3,7 +3,7 @@
  "package": "mmengine",
  "version": "1.0.0",
  "title": "مكتبة mmengine للغة APL",
- "description": "مكتبة mmengine للغة APL. كلمات عربية للغة APL تلف حزمة mmengine.",
+ "description": "محرّك مشاريع OpenMMLab بأسماء عربية: الإعدادات ووسائطها.",
  "entry": "mmengine_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
